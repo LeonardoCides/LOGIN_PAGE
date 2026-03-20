@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="window-frame">
+        <div class="window-header">
+            <span>system_auth.exe</span>
+            <div class="window-controls">
+                <div class="dot" style="background: #000;"></div>
+                <div class="dot" style="background: #fff;"></div>
+            </div>
+        </div>
+        
+        <div class="content">
+    <h2 id="form-title">Access_Granted?</h2>
+    <form id="auth-form">
+        <div id="name-field" class="hidden">
+            <label>Real_Name_Alias</label>
+            <input type="text" id="reg-nome" class="input-field" placeholder="Moritz_Z">
+        </div>
+
+        <label>User_Identifier</label>
+        <input type="email" id="auth-email" class="input-field" placeholder="root@network" required>
+        
+        <label>Encrypted_Key</label>
+        <input type="password" id="auth-senha" class="input-field" placeholder="********" required>
+        
+        <button type="submit" id="main-btn" class="btn-cyber">Execute_Login</button>
+    </form>
+
+    <div class="auth-switch">
+        <span class="blink">></span> 
+        <a href="javascript:void(0)" id="toggle-auth">New_Identity_Required? [Create_Account]</a>
+    </div>
+    
+    <div class="status-bar">
+        > Session_Type: <span id="session-info">Standard_Login</span><br>
+        > MySQL Status: Online<br>
+        > Security: Low_Grade_Bypass
+    </div>
+</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

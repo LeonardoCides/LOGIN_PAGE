@@ -1,0 +1,171 @@
+:root {
+    --bg-color: #0a0a0a;
+    --accent-yellow: #f8ef00;
+    --accent-purple: #a517ba;
+    --accent-cyan: #00f0ff;
+    --text-color: #ffffff;
+    --card-bg: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace; /* Estilo terminal */
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-color);
+    background-image: 
+        linear-gradient(rgba(165, 23, 186, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(165, 23, 186, 0.05) 1px, transparent 1px);
+    background-size: 30px 30px; /* Grid de fundo */
+    color: var(--text-color);
+}
+
+.window-frame {
+    background: var(--card-bg);
+    border: 3px solid var(--accent-yellow);
+    width: 400px;
+    box-shadow: 10px 10px 0px var(--accent-purple); /* Sombra sólida retro */
+    position: relative;
+}
+
+.window-header {
+    background: var(--accent-yellow);
+    padding: 5px 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #000;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.window-controls {
+    display: flex;
+    gap: 5px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border: 1px solid #000;
+}
+
+.content {
+    padding: 30px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    color: var(--accent-cyan);
+    text-shadow: 2px 2px var(--accent-purple);
+}
+
+.input-field {
+    width: 100%;
+    background: #000;
+    border: 2px solid var(--accent-purple);
+    padding: 12px;
+    color: var(--accent-yellow);
+    margin-bottom: 20px;
+    outline: none;
+    font-weight: bold;
+}
+
+.input-field:focus {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 10px var(--accent-cyan);
+}
+
+label {
+    display: block;
+    font-size: 10px;
+    margin-bottom: 5px;
+    color: var(--accent-yellow);
+    text-transform: uppercase;
+}
+
+.btn-cyber {
+    width: 100%;
+    padding: 15px;
+    background: var(--accent-yellow);
+    border: none;
+    color: #000;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.1s;
+    clip-path: polygon(7% 0, 100% 0, 100% 70%, 93% 100%, 0 100%, 0% 30%); /* Corte estilo Cyberpunk */
+}
+
+.btn-cyber:hover {
+    background: var(--accent-cyan);
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0px var(--accent-purple);
+}
+
+.status-bar {
+    margin-top: 20px;
+    font-size: 10px;
+    color: #555;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+}
+
+.auth-switch {
+    margin-top: 15px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.auth-switch a {
+    color: var(--accent-purple);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.auth-switch a:hover {
+    color: var(--accent-cyan);
+    text-shadow: 0 0 5px var(--accent-cyan);
+    background: rgba(0, 240, 255, 0.1);
+}
+
+.blink {
+    color: var(--accent-yellow);
+    animation: blink-animation 1s steps(2, start) infinite;
+}
+
+@keyframes blink-animation {
+    to { visibility: hidden; }
+}
+
+/* Estilo para quando você quiser mostrar o form de registro */
+.hidden {
+    display: none;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Efeito de tremer (Glitch) para a transição */
+.glitch-effect {
+    animation: glitch 0.2s linear;
+}
+
+@keyframes glitch {
+    0% { transform: translate(2px, 0); }
+    25% { transform: translate(-2px, 0); }
+    50% { border-color: var(--accent-cyan); }
+    75% { transform: translate(2px, 0); }
+    100% { transform: translate(0, 0); }
+}

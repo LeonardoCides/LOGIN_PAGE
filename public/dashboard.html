@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>MyDrugs | Control_Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="flex-direction: column;">
+    <div class="window-frame" style="width: 80%; max-width: 900px;">
+        <div class="window-header">
+            <span>mydrugs_v1.0.exe - ADMIN_PANEL</span>
+            <div class="window-controls">
+                <div class="dot" style="background: var(--accent-cyan);"></div>
+            </div>
+        </div>
+        <div class="content">
+            <h2>Welcome_Back, User_01</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div style="border: 1px solid var(--accent-purple); padding: 15px;">
+                    <label>Active_Orders</label>
+                    <p style="font-size: 24px; color: var(--accent-yellow);">124</p>
+                </div>
+                <div style="border: 1px solid var(--accent-purple); padding: 15px;">
+                    <label>Network_Status</label>
+                    <p style="font-size: 24px; color: var(--accent-cyan);">SECURE</p>
+                </div>
+            </div>
+            <br>
+            <button class="btn-cyber" onclick="location.href='/'" style="width: 200px;">Logout</button>
+        </div>
+    </div>
+</body>
+</html>
